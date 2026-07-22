@@ -1,0 +1,40 @@
+# Ambiente Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Configurações locais
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Arquivos temporários
+*.tmp
+
+# Dados brutos Sentinel-2
+dados/bruto/
+
+# Arquivos gerados grandes
+dados/processado/**/*.tif
+dados/processado/**/*.tiff
+
+# GIFs e animações grandes
+dados/dashboard/animacoes/*.gif
+
+# Cache Streamlit
+.streamlit/
+
+# IDE
+.vscode/
+
+# Arquivos temporários Python
+*.egg-info/

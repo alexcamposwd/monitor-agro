@@ -1,0 +1,14 @@
+numpy
+pandas
+geopandas
+rasterio
+rioxarray
+shapely
+pyproj
+matplotlib
+plotly
+streamlit
+folium
+streamlit-folium
+openpyxl
+Pillow

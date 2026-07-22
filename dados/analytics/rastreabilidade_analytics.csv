@@ -1,0 +1,7 @@
+﻿data_hora,produto,etapa,status,mensagem
+2026-07-09 16:05:10,agro_analytics,pipeline,INICIO,Pipeline Agro Analytics iniciado.
+2026-07-09 16:05:11,agro_analytics,pipeline,OK,Pipeline Agro Analytics finalizado com sucesso.
+2026-07-14 22:34:52,agro_analytics,pipeline,INICIO,Pipeline Agro Analytics iniciado.
+2026-07-14 22:34:54,agro_analytics,pipeline,OK,Pipeline Agro Analytics finalizado com sucesso.
+2026-07-16 21:14:48,agro_analytics,pipeline,INICIO,Pipeline Agro Analytics iniciado.
+2026-07-16 21:14:50,agro_analytics,pipeline,OK,Pipeline Agro Analytics finalizado com sucesso.
