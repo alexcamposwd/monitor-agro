@@ -345,37 +345,6 @@ Distribuição:
 - Plotly
 - Matplotlib
 
-# 📁 Estrutura do Projeto
-
-monitor_agro/
-│
-├── geodata_pipeline/
-│ ├── src/
-│ ├── testes/
-│ └── main.py
-│
-├── agro_analytics/
-│ ├── src/
-│ ├── testes/
-│ └── main.py
-│
-├── agro_dashboard/
-│ ├── pages/
-│ ├── src/
-│ └── main.py
-│
-├── dados/
-│ ├── bruto/
-│ ├── processado/
-│ ├── analytics/
-│ └── dashboard/
-│
-├── docs/
-│
-├── requirements.txt
-│
-└── README.md
-
 # ▶️ Como Executar
 
 ## 1. Criar ambiente virtual
