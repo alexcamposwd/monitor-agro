@@ -385,6 +385,7 @@ Qualidade atmosférica:
 Não avaliada
 
 O pipeline mantém essa informação explícita para evitar conclusões incorretas.
+```
 
 # 👨‍💻 Autor
 Alex Campos
