@@ -398,7 +398,8 @@ Executar Agro Analytics
 python -m agro_analytics.main
 
 Executar Dashboard
-streamlit run agro_dashboard/main.py
+python -m streamlit cache clear
+python -m streamlit run agro_dashboard/main.py
 
 # 🚧 Limitações Conhecidas
 Avaliação atmosférica Sentinel-2

@@ -672,3 +672,105 @@ div[data-testid="stVerticalBlock"] {
     padding-bottom: 1rem;
 
 }
+
+/* ==========================================================
+   CORREÇÃO DOS SELECTBOX STREAMLIT
+   Filtros invisíveis no sidebar
+   ========================================================== */
+
+
+/* Texto dos labels dos widgets */
+[data-testid="stWidgetLabel"] {
+    color: #163A24 !important;
+}
+
+[data-testid="stWidgetLabel"] p {
+    color: #163A24 !important;
+}
+
+
+/* Valor selecionado dentro do selectbox */
+div[data-baseweb="select"] span {
+    color: #163A24 !important;
+    opacity: 1 !important;
+}
+
+
+/* Container do selectbox */
+div[data-baseweb="select"] {
+    background-color: white !important;
+}
+
+
+/* Texto interno completo do componente */
+div[data-baseweb="select"] * {
+    color: #163A24 !important;
+}
+
+
+/* Menu aberto */
+ul[role="listbox"] {
+    background-color: white !important;
+}
+
+
+ul[role="listbox"] li {
+    color: #163A24 !important;
+}
+
+
+/* Hover das opções */
+ul[role="listbox"] li:hover {
+    background-color: #E8F5E9 !important;
+}
+
+
+/* ==========================================================
+   CORREÇÃO FINAL - VALOR SELECIONADO NOS SELECTBOX
+   ========================================================== */
+
+
+/* Labels dos filtros */
+section[data-testid="stSidebar"] label {
+    color: #FFFFFF !important;
+    opacity: 1 !important;
+}
+
+
+/* Texto selecionado dentro do selectbox */
+section[data-testid="stSidebar"]
+div[data-baseweb="select"]
+div {
+    color: #163A24 !important;
+    opacity: 1 !important;
+}
+
+
+/* Valor atual selecionado */
+section[data-testid="stSidebar"]
+div[data-baseweb="select"]
+span {
+    color: #163A24 !important;
+    opacity: 1 !important;
+}
+
+
+/* Input interno */
+section[data-testid="stSidebar"]
+input {
+    color: #163A24 !important;
+}
+
+
+/* Placeholder */
+section[data-testid="stSidebar"]
+input::placeholder {
+    color: #163A24 !important;
+}
+
+
+/* Seta do select */
+section[data-testid="stSidebar"]
+svg {
+    fill: #163A24 !important;
+}
